@@ -94,6 +94,6 @@
 </tr>
 </table>
 
-<img src="https://raw.githubusercontent.com/GauravScripts/GauravScripts/output/github-snake.svg" alt="Contribution Graph" width="100%"/>
+<img src="https://raw.githubusercontent.com/GauravScripts/profile-3d/output/github-snake.svg" alt="Contribution Graph" width="100%"/>
 
 
